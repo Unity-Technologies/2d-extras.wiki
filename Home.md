@@ -11,6 +11,9 @@ Welcome to the 2d-extras wiki!
 - Neighbor rules tooltip
 - Backward compatible
 
+## Video (Thanks to Vinark117)
+[![How to make Custom Rule Tiles in Unity Video](http://img.youtube.com/vi/FwOxLkJTXag/0.jpg)](http://www.youtube.com/watch?v=FwOxLkJTXag "How to make Custom Rule Tiles in Unity")
+
 ## Usage
 - Custom Attributes:
 ```csharp
